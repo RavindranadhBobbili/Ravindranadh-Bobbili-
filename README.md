@@ -1,4 +1,4 @@
-⁸# Ravindranadh-Bobbili-
+ Ravindranadh-Bobbili-
 
 
 🚀 Senior Scientist | Materials AI | Machine Learning | Physics-Informed Modeling  
