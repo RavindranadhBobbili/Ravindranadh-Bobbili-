@@ -1,4 +1,4 @@
-# Ravindranadh-Bobbili-
+⁸# Ravindranadh-Bobbili-
 
 
 🚀 Senior Scientist | Materials AI | Machine Learning | Physics-Informed Modeling  
@@ -39,7 +39,7 @@ Production-style AI platform for materials discovery:
 ---
 
 ### 🔹 Materials RAG System
-- Literature mining using OpenAlex / Crossref  
+- Literature mining using Crossref  
 - Evidence-based answering for materials science queries  
 - Automated dataset generation from research papers  
 - Scientific summarization using LLM workflows  
@@ -62,7 +62,7 @@ Python | Flask | FastAPI | Scikit-learn | Pandas | NumPy
 Machine Learning | Deep Learning | Transformers | Generative AI | RAG  
 
 **Deployment**  
-REST APIs | Web Applications | Docker | AWS (learning & deployment)  
+REST APIs | Web Applications | Docker | AWS 
 
 ---
 
